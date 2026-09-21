@@ -1,4 +1,3 @@
-## Proyecto motos
 Este proyecto es una aplicación que creara y gestionara 75 placas en Bogota
 ### Especificaciones tecnicas
 #Lenguaje java
